@@ -25,8 +25,10 @@ For every motive M over a number field K in Burns-Flach Section3.1's motivic-str
 
 ## Steps
 
+- [[programs/equivariant-tamagawa-number-conjecture/frt_d85729fc9a25|Push the frontier: Equivariant Tamagawa number conjecture: Burns-Flach Conjecture4 package]] `verified` · w60
 - [[programs/equivariant-tamagawa-number-conjecture/pm-047-formalize|Formalize Equivariant Tamagawa number conjecture: Burns-Flach Conjecture4 package in Lean 4]] `verifying` · w20
 - [[programs/equivariant-tamagawa-number-conjecture/pm-047-frontier|Map barriers, subcases & attack frontier for Equivariant Tamagawa number conjecture: Burns-Flach Conjecture4 package]] `open` · w30
+- [[programs/equivariant-tamagawa-number-conjecture/task_9ad3917508fc9903|Test the order defect in an explicit projective comparison lattice]] `verified` · w10
 
 <!-- agihome:end -->
 
